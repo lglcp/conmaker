@@ -1,0 +1,19 @@
+{
+  "name": "lgl-maker-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "도급 표준계약 합본 발행 MVP — 메이커(결정론) + 해시 등재 검토면제. 외부 테스트베드(표준 문구·예시값만, 거래 데이터 0).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node supabase/seed.js"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "docx": "9.6.1",
+    "@supabase/supabase-js": "^2.45.0"
+  }
+}
